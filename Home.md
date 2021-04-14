@@ -78,6 +78,7 @@
 	Removed dropped controller. Can be reconnected.
 
 BlinkHomeLight 無効化後
+
 	Starting server on 127.0.0.1:26760
 	All systems go
 	Pro controller connected.
