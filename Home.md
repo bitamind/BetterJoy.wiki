@@ -1,8 +1,26 @@
 * [株式会社 HORI | ワイヤレスホリパッド for Nintendo Switch グレー](https://hori.jp/products/nsw/wireless_horipad_gray_type_c/) メモ
 * [dekuNukem/Nintendo_Switch_Reverse_Engineering: A look at inner workings of Joycon and Nintendo Switch](https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering)
 
-### 
+### BT接続時の標準ボタン割り付け
+    1 - B
+    2 - A
+    3 - Y
+    4 - X
+    5 - L
+    6 - R
+    7 - ZL
+    8 - ZR
+    9 - -
+    10 - +
+    11 - SL
+    12 - SR
+    13 - HOME
+    14 - CAPTURE
+    15 - 
+    16 - 
 
+
+### 
 	Starting server on 127.0.0.1:26760
 	All systems go
 	Pro controller connected.
