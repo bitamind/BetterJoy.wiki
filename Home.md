@@ -1,4 +1,6 @@
-* [株式会社 HORI | ワイヤレスホリパッド for Nintendo Switch グレー](https://hori.jp/products/nsw/wireless_horipad_gray_type_c/) メモ
+### 雑なメモ
+* [株式会社 HORI | ワイヤレスホリパッド for Nintendo Switch グレー](https://hori.jp/products/nsw/wireless_horipad_gray_type_c/) これでテストした
+* [Wireless HORIPAD (Grey) for Nintendo Switch](https://hori.co.uk/wireless-horipad-grey-for-nintendo-switch/) 同じじゃないかな
 * [dekuNukem/Nintendo_Switch_Reverse_Engineering: A look at inner workings of Joycon and Nintendo Switch](https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering)
 
 ### BT接続時の標準ボタン割り付け
